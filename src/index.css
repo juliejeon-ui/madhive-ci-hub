@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --madhive-wise-purple: #291036;
+    --madhive-smart-pink: #FF9BD3;
+    --madhive-local-white: #FDFCFA;
+    --madhive-bg-paper: #FAF6F8;
+    --madhive-bg-card: #FFFFFF;
+    --madhive-border-subtle: #EFE4EE;
+    --madhive-text-primary: #291036;
+    --madhive-text-secondary: #5A4363;
+    --madhive-text-muted: #856E8E;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #FAF6F8;
+    color: #291036;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter Tight', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+    color: #291036;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F3EAF2;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4BEDA;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B998C2;
+}
+
+/* Madhive Custom Utilities */
+.bg-wise-purple {
+  background-color: #291036;
+}
+
+.bg-wise-purple-deep {
+  background-color: #1a0a24;
+}
+
+.bg-wise-purple-surface {
+  background-color: #351646;
+}
+
+.bg-smart-pink {
+  background-color: #FF9BD3;
+}
+
+.border-smart-pink {
+  border-color: #FF9BD3;
+}
+
+.text-smart-pink {
+  color: #FF9BD3;
+}
+
+.text-wise-purple {
+  color: #291036;
+}
+
